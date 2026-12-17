@@ -1258,7 +1258,7 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/217390.ts
 #EXTINF:-1 tvg-id="1443843" tvg-name="TOM & JERRY" tvg-logo="https://go4.pw/ARABE/TOYORBABY.png" group-title="قنوات الأطفال", TOM & JERRY
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/217388.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
-#EXTINF:-1 tvg-id="1443843" tvg-name="TOM & JERRY" tvg-logo="https://go4.pw/ARABE/TOYORBABY.png" group-title="قنوات الأطفال", TOM & JERRY2
+#EXTINF:-1 tvg-id="" tvg-name="TOM & JERRY" tvg-logo="https://go4.pw/ARABE/TOYORBABY.png" group-title="قنوات الأطفال", TOM & JERRY2
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/217389.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 #EXTINF:-1 tvg-id="1443846" tvg-name="قصص الآيات في القرآن" tvg-logo="https://go4.pw/ARABE/kisasayatfiqoran1.png" group-title="قنوات الأطفال", قصص الآيات في القرآن

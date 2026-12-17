@@ -884,7 +884,7 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230688.ts
 
 
 #EXTINF:-1 tvg-id="148155669" tvg-name="MBC Masr comdey" tvg-logo="https://i.ytimg.com/vi/K3iNgfnvaXg/sddefault.jpg" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", MBC Masr comedy
-#STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/824.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/825.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
 

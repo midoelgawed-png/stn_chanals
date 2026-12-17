@@ -872,7 +872,7 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230688.ts
 #STN-STREAM:{"streamId":"primary2","url":"http://100main.cc:80/6V98D4A85QK4S7L/xS5txcwLg0/265663","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
-#EXTINF:-1 tvg-id="148177" tvg-name="MBC Masr comdey" tvg-logo="https://i.ytimg.com/vi/K3iNgfnvaXg/sddefault.jpg" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", MBC Masr comedy
+#EXTINF:-1 tvg-id="148155669" tvg-name="MBC Masr comdey" tvg-logo="https://i.ytimg.com/vi/K3iNgfnvaXg/sddefault.jpg" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", MBC Masr comedy
 http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/824.ts
 
 

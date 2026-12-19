@@ -2156,7 +2156,9 @@ http://195.128.27.253/4116039046/6281134156/2484779
 http://195.128.27.253/4116039046/6281134156/1673514
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLO8PACKZBFrOkARyqs36-BuDozv-AdOg8Toq-eDePeWuG56qMD_hOKbY&s=10" group-title="القنوات المصرية",الخلاصة مسلسلات
-http://195.128.27.253/4116039046/6281134156/2020811
+#STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/2020811","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/2484796.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
 
 
 #EXTINF:-1 tvg-id="",tvg-name="elmadeeh",tvg-logo="https://yt3.googleusercontent.com/HfmDZ3nk2chWZCRUAysf_gUV4m6DgCleFVIlwv2zkDFmKAr8hCGpZx1B4LGQOkxOVfIE_ZQi0KM=s900-c-k-c0x00ffffff-no-rj",group-title="القنوات المصرية", المديح

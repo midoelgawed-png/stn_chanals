@@ -2067,12 +2067,16 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413823.ts
 http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413824.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="alqant 8 tiba" tvg-logo="https://www.tunisia-sat.com/forums/data/attachments/2259/2259776-71a1aec938a07c53b90262e08cea277a.jpg?hash=OxCQV1H7lG" group-title="القنوات المصرية", القناة8 طيبة
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413825.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1654383.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
+http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413825.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="alSHAMS" tvg-logo="https://yt3.googleusercontent.com/tmlrO3EKIV_jowCBMmlZoT1rMdwer1TRQ8wcIQDNjWXXm9eGVCcaUX57waGN2bjvseg8g9pX9dM=s900-c-k-c0x00ffffff-no-rj" group-title="القنوات المصرية", الشمس
-#STN-STREAM:{"streamId":"primary","url":"https://blcco.linkip.org/live/1601_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413875.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/314013.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/2020791","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+https://blcco.linkip.org/live/1601_.m3u8?play=
+http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413875.ts
+http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/314013.ts
+
 
 #EXTINF:-1 tvg-id="" tvg-name="alSHAMS2" tvg-logo="https://i.ytimg.com/vi/ld9iegZVZB0/maxresdefault.jpg" group-title="القنوات المصرية", الشمس2
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1508842.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}

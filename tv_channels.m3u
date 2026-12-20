@@ -2676,6 +2676,30 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/214614.ts
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10"  group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Aflam 1
 #STN-STREAM:{"streamId":"primary","url":"https://blc2cr.linkip.org/live/90109_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10"  group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic اكشن
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671998&extension=ts&play_token=WSm0QGAyeD","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10"  group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic ادفنشر
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671992&extension=ts&play_token=U0r8lpTWq3
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10"  group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic كوميدي
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671996&extension=ts&play_token=qI0bmjok8K
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10"  group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic دراما
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671997&extension=ts&play_token=bdKJr12ppx
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10"  group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic فاملي
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671993&extension=ts&play_token=thB1H2zErP
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10"  group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic رعب
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671995&extension=ts&play_token=ZwPPw1yULx
+
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10"  group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic اانميشن
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671987&extension=ts&play_token=aHKlOJSU68
+
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIPaKl58DqkBfTlPwMoew86KN-PJI2yraNfreHxCfDm9heFA-dYjUmZys&s=10" group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Cinema
 #STN-STREAM:{"streamId":"primary","url":"https://blc2cr.linkip.org/live/90108_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10" group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Masrah
@@ -2692,6 +2716,7 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/214614.ts
 #STN-STREAM:{"streamId":"primary","url":"https://blc2cr.linkip.org/live/90122_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10" group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Action
 #STN-STREAM:{"streamId":"primary","url":"https://blc2cr.linkip.org/live/90120_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671991&extension=ts&play_token=evctXjZ8hG","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #EXTINF:-1 tvg-id="" tvg-logo="http://widget.ottplayer.tv/upictures/c713c8e3-c0de-4826-b6ba-78d49849e3f1.png" group-title="Majestic",MAJESTIC ACTION 2
 #STN-STREAM:{"streamId":"primary","url":"https://blc2cr.linkip.org/live/90120_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10" group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Hindi
@@ -2708,6 +2733,15 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/214614.ts
 #STN-STREAM:{"streamId":"primary","url":"https://blc2cr.linkip.org/live/90111_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10" group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Aflam 2
 #STN-STREAM:{"streamId":"primary","url":"https://blc2cr.linkip.org/live/90110_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10" group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Drama
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671990&extension=ts&play_token=MjcuTHnCh8
+
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10" group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Comedy
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=671989&extension=ts&play_token=8XVIOvybY2
+
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10" group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Fantasy
 #STN-STREAM:{"streamId":"primary","url":"https://blc2cr.linkip.org/live/90121_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYiQvHKe-ms91c7PoGHg72zQDPFt_HS_nxzjZw3g-S8J7XBRg6TvxpfKo&s=10" group-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="Majestic",Majestic Crime
@@ -3141,6 +3175,97 @@ https://blcco.linkip.org/live/896_.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX سينما 1 شوف
 https://blcco.linkip.org/live/898_.m3u8
 
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX 1 بروكار
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667846&extension=ts&play_token=4YyV5bDS9U
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX 1 مرايا 2011
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667861&extension=ts&play_token=aLhFCcfNDM
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX 2 الجوكر
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667847&extension=ts&play_token=SXL17ctrn6
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX 2 مرايا 2000
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667862&extension=ts&play_token=fll3im48SC
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX 3 مرايا99
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667863&extension=ts&play_token=0lnfOeXkp4
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX ACTION
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667852&extension=ts&play_token=zMwKFi9cI9
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX ADEL IMAM
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667860&extension=ts&play_token=r4DUBa8tvY
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX CLASSIC 1
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667853&extension=ts&play_token=0ndbGwcEXG
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX CLASSIC 2
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667854&extension=ts&play_token=5gAIoYIlNz
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX COMEDY 1
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667855&extension=ts&play_token=W9n9bnGR1h
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX COMEDY 2
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667856&extension=ts&play_token=x7YxyblokI
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX DRAMA 1
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667857&extension=ts&play_token=1NTpN0iHwp
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX DRAMA 2
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667858&extension=ts&play_token=U8PQ1qnEMF
+#EXTINF:-1 tvg-logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف MAX", MAX HENEDY
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1667859&extension=ts&play_token=UJxpVfhafR
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", الكبير أوي 1
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370284&extension=ts&play_token=la2HKbr3tP
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", الكبير أوي 2
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370283&extension=ts&play_token=FvqW1aCls6
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", الكبير أوي 3
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370282&extension=ts&play_token=4EbdEBUXdy
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", الكبير أوي 4
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370281&extension=ts&play_token=f75aVoA1v6
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", الكبير أوي 5
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370280&extension=ts&play_token=CjKNOofwjs
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", الكبير أوي 6
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370279&extension=ts&play_token=KfYY375yMI
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", اللعبة 1
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370278&extension=ts&play_token=QyVYmSoJDL
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", اللعبة 2
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370277&extension=ts&play_token=WsY12LwzYA
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", اللعبة 3
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370276&extension=ts&play_token=0x1NbC4M7X
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", الوضع مستقر
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370274&extension=ts&play_token=dfkFwUuqHl
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", جمجوم وبم بم
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370273&extension=ts&play_token=7fK0PQYYzZ
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", دايما عامر
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370271&extension=ts&play_token=7WrqRCGERT
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", رامز نيفر إند
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370275&extension=ts&play_token=cfnb0BDADi
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", في ال لا لا لاند
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370272&extension=ts&play_token=eKjGFQvU9x
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف كوميديا", وش السعد
+http://103.176.90.139:80/play/live.php?mac=00:1A:79:EB:BC:99&stream=548599&extension=ts&play_token=KuAQCSTV4y
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", أبو جبل
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370222&extension=ts&play_token=wWZp1iJFft
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", الأب الروحي 1
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370221&extension=ts&play_token=6ejM7torED
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", الأب الروحي 2
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370220&extension=ts&play_token=bDwyvEqTUQ
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", الجوكر
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370211&extension=ts&play_token=BtK5Kn4AwW
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", الزيبق
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370212&extension=ts&play_token=UKGXSYgUt1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", عفاريت عدلي علام
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370219&extension=ts&play_token=RlJDN9yDKl
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", علامة إستفهام
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370218&extension=ts&play_token=7WIfreVId6
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", كلبش 1
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370217&extension=ts&play_token=4t7sZfrpEL
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", كلبش 2
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370216&extension=ts&play_token=3KUAVscEB8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", كلبش 3
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370215&extension=ts&play_token=3lLMX8DrCS
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", مقابلة مع السيد أدم
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370210&extension=ts&play_token=MuGKHXt4ZZ
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", هارون الرشيد
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370214&extension=ts&play_token=mzB2OzXfzD
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", وش تاني
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370213&extension=ts&play_token=yLl598tBks
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHtO2kwsjDlFdBqQr8VVnH-9aKk-xojF-55JRJfl_Xcg&s" group-title="قنوات شوف دراما", ولاد سلطان
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=370223&extension=ts&play_token=iOevXQm6pX
+
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://imcxvwnpotllihmocrfa.supabase.co/storage/v1/object/public/apk-files/products-webp/1775076807790.webp" group-logo="https://imcxvwnpotllihmocrfa.supabase.co/storage/v1/object/public/apk-files/products-webp/1775076807790.webp"group-title="قنوات MAX", MAX Kids
 https://blcco.linkip.org/live/899_.m3u8
@@ -3480,10 +3605,11 @@ https://blcco.linkip.org/live/1012_.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr1dFDgWwIpH8YonW_KqAJFZiNZB-HmEIT6s2vdncqUg&s=10" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlIebf4jDgaCa0360jF1ydwDGH5rLvV0Y79_So4kESmS35cHJqLdAh0Kk&s=10" group-title="قنوات النجوم", عادل امام
-#STN-STREAM:{"streamId":"primary","url":"https://blcco.linkip.org/live/959_.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230756.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/109156.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672054&extension=ts&play_token=Q1jyvyyyO3","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672055&extension=ts&play_token=cRH2nWalwG","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+https://blcco.linkip.org/live/959_.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXYX-DV1F94U3JGUIyXE0GtQTCd2ep3N5o7X3AyINPCQQ-x2dPaTAMISSY&s=10" group-title="قنوات النجوم", نور الشريف
 #STN-STREAM:{"streamId":"primary","url":"https://blcco.linkip.org/live/944_.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -3510,14 +3636,15 @@ https://blcco.linkip.org/live/1012_.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://media0106.elcinema.com/uploads/_315x420_2268328b39ea214e6ed4d52eb7e1ef3a4d600c27dc40aecc08d937effc307389.jpg" group-title="قنوات النجوم", احمد السقا
-#STN-STREAM:{"streamId":"primary","url":"https://blcco.linkip.org/live/951_.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230751.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672050&extension=ts&play_token=m5Cfh79lsj","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://media0106.elcinema.com/uploads/_315x420_43cb844989e586ed3874b1ebe5e0a17414abe221b30e2d64e4411f2b133a2421.jpg" group-title="قنوات النجوم", احمد حلمي
-#STN-STREAM:{"streamId":"primary","url":"https://blcco.linkip.org/live/952_.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230750.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/109158.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672051&extension=ts&play_token=14ZPEjmmmW","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+https://blcco.linkip.org/live/952_.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://media0106.elcinema.com/uploads/_320x_ed0b2d379d1768b332305ca1bb8ac1df4a4a0f312fc57b30596b3b3817ebc026.jpg" group-title="قنوات النجوم", محمود عبد العزيز
@@ -3528,9 +3655,11 @@ https://blcco.linkip.org/live/1012_.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://media0106.elcinema.com/uploads/_315x420_e43478f7fe1130a88f5ca19728006caf67aece647d91393102b620400cd66355.jpg" group-title="قنوات النجوم", احمد زكي
-#STN-STREAM:{"streamId":"primary","url":"https://blcco.linkip.org/live/950_.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230755.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/109155.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672052&extension=ts&play_token=1vPm1CfEbI","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672053&extension=ts&play_token=vofgwoU8Eg","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+https://blcco.linkip.org/live/950_.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Ssj4D46OOmqjKHkhS3g5V19_C43VP1kLG1g_QwL5bf1tZ8aWA4JWUTVA&s=10" group-title="قنوات النجوم",سعاد حسني
@@ -3556,11 +3685,20 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230760.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyPUiMFoHjMKiPvCiPtPCet0v-9U2yRbWPwNQxA7lV7HWu-irczux-iw-1&s=10" group-title="قنوات النجوم",Vin Diesel
 http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230757.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9xuI_mtcsMqJfsYZ2EcB13tvP5cG2bgbzbWq0vFoyfzHg8JiaFvDvfAKl&s=10" group-title="قنوات النجوم",Tom Cruise
-http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230758.ts
+#STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230758.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672056&extension=ts&play_token=sYLNaxtf4V","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672057&extension=ts&play_token=afYEVkBIcX","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT25eEKqXY3z-LPhiaLBeZ222wKUARuyg_vkBmdKegriFUgGicOnoj-aM&s=10" group-title="قنوات النجوم",Arnold Schwarzenegger
 http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230763.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzu4G4y0FPpYULX7NXm4AVBqDWdiZYpSg9fW9b_nl6PGUXx5UjwT2aiak&s=10" group-title="قنوات النجوم",Sylvester
 http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230759.ts
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQsnaj3hTPxxPVbSYGUKPOayWti3XCOnsyt8LsEIVYcw&s=10" group-title="قنوات النجوم",TOM HANKS
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672059&extension=ts&play_token=YqyBVOU4hq","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary","url":"http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672058&extension=ts&play_token=v1gDvWtxLz","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2v2q6vJOUvs33xEbwT4J0MAJvJE9UmeNTW9b9J5R9UmKDyp44xULoiFI&s=10" group-logo="https://yt3.googleusercontent.com/9lQaBAF70QCZdNSNJuuZKgSlwgd6FZ517uFPDj8XQt5VSvaUIOSpLzS6VLkv1kkQ0gbwlOAd2VU=s900-c-k-c0x00ffffff-no-rj" group-title="دروس اون لاين", تعليم قيادة السيارات

@@ -1772,11 +1772,7 @@ http://195.128.27.253/4116039046/6281134156/2020795
 
 
 #EXTINF:-1 tvg-id="",tvg-name="ALHAYAT EGYPT",tvg-logo="https://yt3.googleusercontent.com/K3FpWCwYwdgPvB-iEPcW1sru7UQnPv6V_1-YwOrJLZF7Vc5O2FAHLo6Nf29L8eZ03LU7ZG6lIQ=s900-c-k-c0x00ffffff-no-rj",group-title="القنوات المصرية", ALHAYAT
-#STN-STREAM:{"streamId":"primary","url":"https://blcco.linkip.org/live/1613_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/825.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413841.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/17129.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"http://185.9.2.18/chid_659/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
 
 #EXTINF:-1 tvg-id="",tvg-name="ALHAYAT EGYPT2",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN-BptQoQsPe4bdmCV5bJzJ6g6KByB3wrQUBwoaQ3vdlvKmFqdsiKsGrU&s=10",group-title="القنوات المصرية", ALHAYAT DRAMA
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1853353","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -1864,12 +1860,7 @@ http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/800.ts
 
 
 #EXTINF:-1 tvg-id="",tvg-name="📡Panorama Food",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCVJNyWD53EWcVTe-tPOr-jo_88P_KfI58UMh42NNPBoAzkpYuerADzSE&s=10" group-title="القنوات المصرية",PNC Food
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://185.9.2.18/chid_367/index.m3u8
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/799.ts
-http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413874.ts
+
 
 #EXTINF:-1 tvg-id="" tvg-logo="http://widget.ottplayer.tv/upictures/d43d570e-33da-42a5-baca-e91790eb502e.png" group-title="القنوات المصرية",CIMA HD
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1508817","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -1932,8 +1923,7 @@ http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/858.ts
 
 
 #EXTINF:-1 tvg-logo="https://go4.pw/ARABE/extralive.png" group-title="القنوات المصرية",EXTRA مباشر HD
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/318630.ts
+
 
 
 #EXTINF:-1 tvg-id="" tvg-name="alnahar" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ElsefZg7AgIxevIQXQMp5A8oSsVWTeEeVtkva7Pg42tCv4CL4supXjo&s=10" group-title="القنوات المصرية", النهار
@@ -1954,10 +1944,7 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413836.ts
 http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/839.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="alnahar life" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXMkuRnS9P1MYdp4LKzzfnPfpTHEVeOErwFMMmFGs_WvpmQE1kTSOmpDw&s=10" group-title="القنوات المصرية", النهار Life
-#STN-STREAM:{"streamId":"primary2","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413835.ts
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606116.ts
+
 
 #EXTINF:-1 tvg-id="" tvg-name="alqahera we elnas" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOwrVtTEKlVe9rwlYXxzTTMbHNt6arg2gRMX5lARxv4PAYIB1ckIlo81M&s=10" group-title="القنوات المصرية", القاهرة والناس 1
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1508828","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -2072,12 +2059,10 @@ https://blcco.linkip.org/live/1626_.m3u8?play=
 
 
 #EXTINF:-1 tvg-id="" tvg-name="alqant 3 qahera" tvg-logo="https://www.tunisia-sat.com/forums/data/attachments/2259/2259769-378adafc6f4aad51ac9adfce8188e5eb.jpg?hash=Ix5xyrGpmD" group-title="القنوات المصرية", القناة3 القاهرة
-#STN-STREAM:{"streamId":"primary2","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413820.ts
+
 
 #EXTINF:-1 tvg-id="" tvg-name="alqant 4 qanal" tvg-logo="https://www.tunisia-sat.com/forums/data/attachments/2259/2259770-a012a7804b3724bb3d2433c188d1562e.jpg?hash=Cvi6LBkT-l" group-title="القنوات المصرية", القناة4 القنال
-#STN-STREAM:{"streamId":"primary2","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413821.ts
+
 
 #EXTINF:-1 tvg-id="" tvg-name="alqant 5 alex" tvg-logo="https://www.tunisia-sat.com/forums/data/attachments/2259/2259772-185215a55f42734e163fd77fc510bde8.jpg?hash=LY_rTvT0SO" group-title="القنوات المصرية", القناة5 الاسكندرية
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/2020775","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -2095,7 +2080,6 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413824.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="alqant 8 tiba" tvg-logo="https://www.tunisia-sat.com/forums/data/attachments/2259/2259776-71a1aec938a07c53b90262e08cea277a.jpg?hash=OxCQV1H7lG" group-title="القنوات المصرية", القناة8 طيبة
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1654383.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-
 http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413825.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="alSHAMS" tvg-logo="https://yt3.googleusercontent.com/tmlrO3EKIV_jowCBMmlZoT1rMdwer1TRQ8wcIQDNjWXXm9eGVCcaUX57waGN2bjvseg8g9pX9dM=s900-c-k-c0x00ffffff-no-rj" group-title="القنوات المصرية", الشمس
@@ -2112,29 +2096,26 @@ http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606146.ts
 
 
 #EXTINF:-1 tvg-id="" tvg-name="HEYA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRind08dzs8xyJwPcTbOmg9eOoCwRwgPZYYT9qonEFgew&s" group-title="القنوات المصرية", هـــي
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413888.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606115.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
 
 #EXTINF:-1 tvg-id="" tvg-name="NEMO KIDS TV HD" tvg-logo="https://i.ytimg.com/vi/zg9E8FzZb7Q/sddefault.jpg" group-logo="https://www.alghad.tv/image/716/493/2022-10/%D9%86%D8%A7%D9%8A%D9%84-%D8%B3%D8%A7%D8%AA.jpg" group-title="القنوات المصرية", العروسة دراما 
-http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/818.ts
+
+
+#EXTINF:-1 http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/818.ts
 
 
 #EXTINF:-1 tvg-id="",tvg-name="BEIT ELDRAMA",tvg-logo="https://media.sabaharabi.com/img/25/11/25/690533.webp",group-title="القنوات المصرية", بيت الدراما
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413845.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 #EXTINF:-1 tvg-id="",tvg-name="TOP DRAMA",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5i8YVeqlK85OVcxJ70L1iCJ1Oc7u_CLNsSkuw2dNkA--uNPTImOpipqa&s=10",group-title="القنوات المصرية", TOP DRAMA
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/2020808","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413891.ts
 
 #EXTINF:-1 tvg-id="",tvg-name="TOP ZAMAN",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFfOmRBymiARZCxMhD9vzBrD-tma-9DVG28HCY_u-hsvuuVvm5PKDtjac&s=10",group-title="القنوات المصرية", TOP ZAMAN
-#STN-STREAM:{"streamId":"primary2","url":"http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606148.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
 #EXTINF:-1 tvg-id="",tvg-name="ELMAHROSA",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKKhbd-tgQsuvcO20pCJF5Nhcua7f6hNamJMezIDJoYyHxU7gNwR54kqBR&s=10",group-title="القنوات المصرية", المحروسة
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413893.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 #EXTINF:-1 tvg-id="",tvg-name="MASR ELBBALD",tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nH4DAXdndoTDZ1bxxJShkxyEkMBLRsoa3paJdCvT9S6mA=s900-c-k-c0x00ffffff-no-rj",group-title="القنوات المصرية", مصر البلد
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413878.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 #EXTINF:-1 tvg-id="",tvg-name="MASR ELMOSTAKBAL",tvg-logo="https://yt3.googleusercontent.com/tXEh9SffZ3hNppktTEGNCTtq_nTntodJuBXtiTlHG3-x3PrmPIxESqnpU4ZVEZFWKWu8gIXoR_A=s900-c-k-c0x00ffffff-no-rj",group-title="القنوات المصرية", مصر المستقبل
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1508844.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -2165,7 +2146,7 @@ http://195.128.27.253/4116039046/6281134156/1673518
 #EXTINF:-1 tvg-logo="https://img.youm7.com/xlarge/12015222756.jpg" group-title="القنوات المصرية",حبيشة اليوم
 http://195.128.27.253/4116039046/6281134156/2484785
 
-#EXTINF:-1 tvg-logo="https://img.youm7.com/xlarge/12015222756.jpg" group-title="القنوات المصرية",حبيشة اليوم
+#EXTINF:-1 tvg-logo="https://img.youm7.com/xlarge/12015222756.jpg" group-title="القنوات المصرية",حبيشة دراما
 http://195.128.27.253/4116039046/6281134156/2484783
 
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mHc63Ctk_4vRXb71cMqFuk9f9ZDSVNu-fGxxYzOUwrfQ=s900-c-k-c0x00ffffff-no-rj" group-title="القنوات المصرية",ماجيستيك افلام
@@ -2203,83 +2184,65 @@ http://195.128.27.253/4116039046/6281134156/2020812
 #EXTINF:-1 tvg-id="",tvg-name="elmadeeh",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_dWH22_CvI1EGujw87l8euPrcLpYzMLw-iuIaF69Re6FzFaaVun6YkRM&s=10",group-title="القنوات المصرية", المصراوية
 http://195.128.27.253/4116039046/6281134156/2484798
 
-#EXTINF:-1 tvg-id="",tvg-name="elmadeeh",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnMU0Dn33INfY9o-eA6oeOqcxVmdK9iFf4tg_oFOhIhMTAz-KDtGZtu08M&s=10"القنوات المصرية", الهوانم
+#EXTINF:-1 tvg-id="",tvg-name="elmadeeh",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnMU0Dn33INfY9o-eA6oeOqcxVmdK9iFf4tg_oFOhIhMTAz-KDtGZtu08M&s=10", group-title="القنوات المصرية", الهوانم
 http://195.128.27.253/4116039046/6281134156/1673516
 
 #EXTINF:-1 tvg-id="",tvg-name="drama elyoum",tvg-logo="https://alfrsantv.com/wp-content/uploads/2024/08/drama-Alyoom.png",group-title="القنوات المصرية", دراما اليوم
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606121.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="elsa3yda",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjNjbEgxOsljXRgCeIiAVc3CHCUYFTucOPbI4q1LGDcM8pKd67Dt1tifU&s=10",group-title="القنوات المصرية", الصعايدة
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606124.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="halla mosar3a",tvg-logo="https://i.ytimg.com/vi/ROULPi-YlFg/sddefault.jpg",group-title="القنوات المصرية", هلا مصارعة
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606125.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="DOLLY MOSALSALAT",tvg-logo="https://www.altkia.com/wp-content/uploads/2017/03/DollyMosalsalat.jpg",group-title="القنوات المصرية", دولي مسلسلات
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606151.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="WEST ELBALD",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeMvegwDGmrf7TUWBtmr9d5a6ee6cvJWLZc2ZCY1ftHQk6ZOIUXcwP4p0&s=10",group-title="القنوات المصرية", وسط البلد
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606134.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="GOMHORYA TV",tvg-logo="https://mersalnews.com/wp-content/uploads/2026/02/IMG-20260207-WA0040.webp",group-title="القنوات المصرية", الجمهورية TV
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606131.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="ALZAEM CINEMA",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCtVHQAf64LIdu2EBP-byUzt6TpjRN_KCjgDe39E0ilpugY_fLFlFSMhyq&s=10",group-title="القنوات المصرية", الزعيم سينما
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606150.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="ALZAEM CINEMA2",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCtVHQAf64LIdu2EBP-byUzt6TpjRN_KCjgDe39E0ilpugY_fLFlFSMhyq&s=10",group-title="القنوات المصرية", الزعيم دراما
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606149.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="ALSHASHA 1",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoYsrh0WKKz6dkH0-oMhTk3V6L5X41hJmucYsBbTQJLyxZ_ZFCU2dVAVlD&s=10",group-title="القنوات المصرية", الشاشة اليوم
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606136.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="ALSHASHA 2",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoYsrh0WKKz6dkH0-oMhTk3V6L5X41hJmucYsBbTQJLyxZ_ZFCU2dVAVlD&s=10",group-title="القنوات المصرية", الشاشة حكايات
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606137.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="ALSHASHA 3",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoYsrh0WKKz6dkH0-oMhTk3V6L5X41hJmucYsBbTQJLyxZ_ZFCU2dVAVlD&s=10",group-title="القنوات المصرية", الشاشة دراما
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606138.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="MELODEY 11",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4GlgvQP9vqwKn4HxSbp78bZFYtlY83eeQqp7YvK7rEw&s=10",group-title="القنوات المصرية", ميلودي افلام
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1508832","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 https://blcco.linkip.org/live/1578_.m3u8?play=
 
-:-1 tvg-id="",tvg-name="MELODEY 1",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQepAxWmJ72_KOTPfO9VsBaYrJz_-Xe9AEr4t2Zmh-YtqD_GlwJpdb0_fok&s=10",group-title="القنوات المصرية", ميلودي كلاسيك
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://100main.cc:80/DT33ZSW2JHP3U1M/DVYS2efUiw/822
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/822.ts
+#EXTINF:-1 tvg-id="",tvg-name="MELODEY 1",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQepAxWmJ72_KOTPfO9VsBaYrJz_-Xe9AEr4t2Zmh-YtqD_GlwJpdb0_fok&s=10",group-title="القنوات المصرية", ميلودي كلاسيك
+
 
 #EXTINF:-1 tvg-id="",tvg-name="MELODEY 2",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG0pytVzKFi7WdWcdWlsfH8i0HSo0CMrve0jZom_e-HMdPMv7xEVb4WQo&s=10",group-title="القنوات المصرية", ميلودي دراما
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/2020802","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606119.ts
 
 #EXTINF:-1 tvg-id="",tvg-name="SUKAREYA 1",tvg-logo="https://go4.pw/ARABE/sukariyadrama.png",group-title="القنوات المصرية", السكرية دراما
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606144.ts
+
 
 
 #EXTINF:-1 tvg-id="",tvg-name="SUKAREYA 2",tvg-logo="https://go4.pw/ARABE/sukariyahekayat.png",group-title="القنوات المصرية", السكرية حكايات
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606143.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="SUKAREYA 3",tvg-logo="https://alfrsantv.com/wp-content/uploads/2024/09/Sukariya.jpg",group-title="القنوات المصرية", السكرية سينما
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/606139.ts
+
 
 #EXTINF:-1 tvg-id="",tvg-name="DAHAB MOSALSALAT",tvg-logo="https://go4.pw/ARABE/DAHABMUSALSALAT.png",group-title="القنوات المصرية", دهب مسلسلات
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/929531.ts
+
 
 #EXTINF:-1 tvg-id="" tvg-name="MAZZIKA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaEvKxGLxgcyUOyCx4DIbW6qISGlZdMGhl3KznSxPS1RGjl8S7tihCqKI&s=10" group-logo="https://www.alghad.tv/image/716/493/2022-10/%D9%86%D8%A7%D9%8A%D9%84-%D8%B3%D8%A7%D8%AA.jpg" group-title="القنوات المصرية", MAZZIKA 
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1509086","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -2305,14 +2268,10 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413892.ts
 
 
 #EXTINF:-1 tvg-id="" tvg-name="aghani" tvg-logo="https://yt3.googleusercontent.com/aXrmnUr6JNAWoTlsRC7C-8e57Qv4D__BSeG5f4Upc9eMORiP_1WH8R8uj8X6MLhV3Lzeg30y_1M=s900-c-k-c0x00ffffff-no-rj" group-title="القنوات المصرية", Aghani
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/414076.ts
+
 
 #EXTINF:-1 tvg-id="" tvg-name="arabicia" tvg-logo="https://play-lh.googleusercontent.com/2RF0w3cx_Qg5jEZoK0TvdepK8fvD852a64fS6d0Wwcg-rm63UGBQ6_HOiRhz0_Dou-zCIr5kISUPsMtYai7nEdg" group-title="القنوات المصرية", Arabica
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/414075.ts
-http://my8k.gamerdz1517.com/live/gamerdz1517/professional-team/826.ts
+
 
 #EXTINF:-1 tvg-id="" tvg-name="DUBAI ONE" tvg-logo="https://www.dubaione.ae/content/dam/Common/brands1/dubaione231123/DubaiOne-Logo.png" group-title="القنوات المصرية", DUBAI ONE
 http://pro.netmos.ovh:7355/31555871246941974/U09ZEDdu@6X!PeD/745

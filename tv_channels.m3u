@@ -934,9 +934,7 @@ https://blcco.linkip.org/live/1642_.m3u8
 
 #EXTINF:-1 tvg-id="148155669" tvg-name="MBC Masr comdey" tvg-logo="https://i.ytimg.com/vi/K3iNgfnvaXg/sddefault.jpg" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", MBC comedy
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/825.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1508856","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1527764","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1509051","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 #EXTINF:-1 tvg-id="148172225" tvg-name="MBC Masr Drama" tvg-logo="https://shahid.mbc.net/mediaObject/7bab05e3-4048-4d57-a781-00668c2ce308" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", MBC Masr Drama HD
 #STN-STREAM:{"streamId":"primary2","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -1210,6 +1208,7 @@ http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/265655
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ytimg.com/vi/iIHXlAuQnsI/sddefault.jpg?v=65490a12" group-title="ROTANA",ROTANA MUSIC 
+#STN-STREAM:{"streamId":"primary2","url":"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1508867.ts":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1539991.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
@@ -1812,6 +1811,11 @@ http://195.128.27.253/4116039046/6281134156/2020795
 
 
 #EXTINF:-1 tvg-id="",tvg-name="ALHAYAT EGYPT",tvg-logo="https://yt3.googleusercontent.com/K3FpWCwYwdgPvB-iEPcW1sru7UQnPv6V_1-YwOrJLZF7Vc5O2FAHLo6Nf29L8eZ03LU7ZG6lIQ=s900-c-k-c0x00ffffff-no-rj",group-title="القنوات المصرية", ALHAYAT
+#STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1508856","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1509051","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
+
+
 
 
 #EXTINF:-1 tvg-id="",tvg-name="ALHAYAT EGYPT2",tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN-BptQoQsPe4bdmCV5bJzJ6g6KByB3wrQUBwoaQ3vdlvKmFqdsiKsGrU&s=10",group-title="القنوات المصرية", ALHAYAT DRAMA

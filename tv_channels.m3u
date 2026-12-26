@@ -637,6 +637,7 @@ http://195.128.27.253/4116039046/6281134156/2020807
 #EXTINF:-1 tvg-id="" tvg-name="osn YAHALLA" tvg-logo="https://pbs.twimg.com/profile_images/1737420087311671296/S211pbPC_400x400.jpg" group-title="OSN", OSN YAHALLA
 #STN-STREAM:{"streamId":"primary","url":"http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288419.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"http://neonqptan.top:8080/live/6321786904471/afe4b6d7deb5/53170.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1092236","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
@@ -695,8 +696,6 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/472680.ts
 
 
 #EXTINF:-1 tvg-id="" tvg-name="TURCODRAMA" tvg-logo="https://content.osn.com/logo/channel/cropped/OCM.png" group-title="OSN", TURCO_DRAMA
-#STN-STREAM:{"streamId":"primary2","url":"http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1092237","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://neonqptan.top:8080/live/6321786904471/afe4b6d7deb5/53170.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
 #EXTINF:-1 tvg-id="" tvg-name="osn  - Showcase" tvg-logo="https://media0103.elcinema.com/tvguide/1394_1.png" group-logo="" group-title="OSN", OSN TV Showcase
@@ -735,7 +734,6 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/472686.ts
 #EXTINF:-1 tvg-id="" tvg-name="OSN TV ONE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC9APSruEQoJFr5xHrXpeChd16M3sBZwYm_KAFQMQmEg&s=10" group-logo="" group-title="OSN", OSN TV ONE
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288454.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/725887","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/71248","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
 
@@ -746,7 +744,6 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/472686.ts
 #EXTINF:-1 tvg-id="" tvg-name="OSN TV Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBtVFrl3urlloy-TOLNFudwuMKWu4JcF0YRP7MPIMGxQ&s=10" group-logo="" group-title="OSN", OSN TV Kids
 
 #EXTINF:-1 tvg-id="" tvg-name="OSN TV Kids zone" tvg-logo="https://i.ytimg.com/vi/ALXQIXKrFI8/sddefault.jpg" group-logo="" group-title="OSN", OSN Kids Zone
-http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/632204
 
 
 
@@ -754,7 +751,9 @@ http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/632204
 
 
 #EXTINF:-1 tvg-id="" tvg-name="CARTOON NETWORK AR" tvg-logo="https://go4.pw/AMERICA/USA/CARTOONNETWORK.png" group-title="OSN", CARTOON NETWORK AR
+#STN-STREAM:{"streamId":"primary2","url":"http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/71248","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/725877","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
 
 #EXTINF:-1 tvg-id="" tvg-name="CARTOOINTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8ApZQuHWexN55hsv-6-N8WW7MBFbivx6ahSmJIe4FM9Lq_-7B7pPlYzGv&s=10" group-logo="" group-title="OSN", CARTOOINTO
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/842656","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -764,14 +763,12 @@ http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/632204
 #EXTINF:-1 tvg-id="" tvg-name="ALFA Cinema 1" tvg-logo="https://media0103.elcinema.com/tvguide/1150_1.png" group-logo="" group-title="OSN", ALFA Cinema 1
 #STN-STREAM:{"streamId":"primary2","url":"http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://sa.xurvani.cfd/live/564500400/3839746022/725866.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/48927","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
 
 #EXTINF:-1 tvg-id="" tvg-name="ALFA Cinema 2" tvg-logo="https://content.osn.com/bob/745x419/CM2.jpg" group-logo="" group-title="OSN", ALFA Cinema 2
 #STN-STREAM:{"streamId":"primary2","url":"http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288467.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1545990","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://sa.xurvani.cfd/live/564500400/3839746022/725865.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
@@ -785,16 +782,17 @@ http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/632204
 
 #EXTINF:-1 tvg-id="" tvg-name="ALFA musalsalat2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6wTa_bApsFBopJIIH5bOAlG9EI-goOp5XG50YOeBD9RFVgVhL0b7cyaA&s=10" group-logo="" group-title="OSN", ALFA Musalsalat+2
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288435.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/472650.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/725868","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/48926","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-
+http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/472650.ts
 
 
 
 #EXTINF:-1 tvg-id="" tvg-name="ALFA Alyoum" tvg-logo="https://i.ytimg.com/vi/E7QlgJDQ8i0/sddefault.jpg" group-logo="" group-title="OSN", ALFA Alyoum
 #STN-STREAM:{"streamId":"primary2","url":"http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288438.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288439.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1545990","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://sa.xurvani.cfd/live/564500400/3839746022/725867.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/725867","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/48928","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -808,7 +806,6 @@ http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/632204
 
 
 #EXTINF:-1 tvg-id="" tvg-name="music now" tvg-logo="https://images.tv.osn.com/colossus/images/movie/1936867661/landscapewithtitle/1936867661_LTT.jpg?im=Resize=(1248)" group-logo="" group-title="OSN", ALFA Music Now
-http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288438.ts
 
 
 
@@ -841,6 +838,9 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288438.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="OSN TLC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfeqqWujExvqGs8_tF338mhnkvgTx-Ff6sk3h_5HGKypQ5QrxfPl7wtjQ&s=10" group-title="OSN",  TCM
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/725894","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
+
+#EXTINF:-1 tvg-id="" tvg-name="OSN Discovery family" tvg-logo="https://original.fontsinuse.com/fontsinuse.com/use-images/N264/264805/264805.png" group-title="OSN",  Discovery Family
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/725892","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
@@ -849,7 +849,6 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288438.ts
 
 
 #EXTINF:-1 tvg-id="" tvg-name="disneyjr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtEuoU11no4PudjDoYBRJEPjKAM0YFnT_dpfN-Y4BuKw&s=10" group-logo="" group-title="OSN", Disney JR
-http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/48919
 
 
 
@@ -865,6 +864,7 @@ https://blcco.linkip.org/live/1831_.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="ART HEKAYAT2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxM1AGvjjnttES5CA0Y9plNNNEPxNpU2E_1Qw9haSS&s=10" group-title="ART", ART Hekayat 2
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288431.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/111397.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1508901.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/725902","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
@@ -876,7 +876,6 @@ https://blcco.linkip.org/live/1831_.m3u8
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/111398.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288432.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1508905.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://neonqptan.top:8080/live/6321786904471/afe4b6d7deb5/52849.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/725906","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://pro.dynexisis.xyz:80/play/live.php?mac=00:1A:79:D5:6C:EF&stream=1353146&extension=ts&play_token=zVMtyyNkwh&sn2=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
@@ -884,7 +883,6 @@ https://blcco.linkip.org/live/1831_.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-name="ART AFLAM 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNL_wH1NR3AzRjZOXb-nB0dyfgmclAHHnqvAQbR5AvBg&s=10" group-title="ART", ART AFLAM 2
-#STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/111397.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1508904.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.dynexisis.xyz:80/play/live.php?mac=00:1A:79:D5:6C:EF&stream=1353145&extension=ts&play_token=0ZZYsXS7qe&sn2=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/179942.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -900,6 +898,7 @@ https://blcco.linkip.org/live/1831_.m3u8
 #STN-STREAM:{"streamId":"primary","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/288436.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://195.128.27.253/4116039046/6281134156/1508903.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://sa.xurvani.cfd:80/564500400/3839746022/725904","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/48927","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/48927
 http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/48932
 
@@ -908,8 +907,7 @@ http://100main.cc:80/LV4951VT9D5G9B5/uYya6lb7gb/48932
 #STN-STREAM:{"streamId":"primary","url":"http://pro.dynexisis.xyz:80/play/live.php?mac=00:1A:79:D5:6C:EF&stream=1353148&extension=ts&play_token=3jH1Ac2NXm&sn2=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
-#EXTINF:-1 tvg-id="" tvg-name="OSN Art" tvg-logo="https://i.ytimg.com/vi/vm3X4bJQbkw/maxresdefault.jpg" group-title="ART", Art Documentary
-http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230688.ts
+
 
 
 #EXTINF:-1 tvg-id="148179" tvg-name="MBC Masr" tvg-logo="https://insiteooh.com/storage/media/brands/34885/MBC-Masr.jpg" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", MBC Masr HD
@@ -965,13 +963,12 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413935.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVaqHn0eal82YVdxYJcdSyHr6w_EKpZOoefabelYv49ecONxIDSUequfM&s=10" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C",MBC 2
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1508898.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://dasifnz3.otttv.pw/iptv/ZASGRTFYHX4RT9/15198/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary3","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eecb68069151/index.mpd","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 https://blcco.linkip.org/live/1651_.m3u8
 https://blcco.linkip.org/live/1662_.m3u8
 http://185.191.126.127:8080/live//0566084413/1394394776132208/45168.ts
 http://154.58.202.18:8080/mbc2/tracks-v1a1/mono.m3u8
 http://100main.cc:80/live/6V98D4A85QK4S7L/xS5txcwLg0/978.ts
-
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eecb68069151/index.mpd
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i0.wp.com/ksalogo.com/wp-content/uploads/2025/04/MBC-3.png?fit=1000%2C1000&ssl=1" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C",MBC 3
@@ -1001,29 +998,25 @@ https://blcco.linkip.org/live/1658_.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://e.top4top.io/p_3549rxyxo0.jpg" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C",MBC أكشن
 #STN-STREAM:{"streamId":"primary3","url":"http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary3","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/8ea6ca1108d03e03da5e61372354f5c8/index.mpd","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1508887.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 http://100main.cc:80/live/6V98D4A85QK4S7L/xS5txcwLg0/975.ts
 https://blcco.linkip.org/live/1644_.m3u8
 https://blcco.linkip.org/live/1657_.m3u8
-
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/8ea6ca1108d03e03da5e61372354f5c8/index.mpd
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://shahid.mbc.net/mediaObject/30fc764d-ede8-4024-b2fa-ab9cbe4d86f0" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C",MBC بوليود
 #STN-STREAM:{"streamId":"primary3","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary3","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"https://blcco.linkip.org/live/1646_.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"https://blcco.linkip.org/live/1656_.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+https://blcco.linkip.org/live/1656_.m3u8
+https://blcco.linkip.org/live/1646_.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsFGNi8Y3FS_mgxlG3CvjuuVwVndA_JjN6kTXvKm45Lp-tETUpVJbdOME&s=10" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C",MBC العراق
 #STN-STREAM:{"streamId":"primary3","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary3","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"https://blcco.linkip.org/live/1640_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+https://blcco.linkip.org/live/1640_.m3u8?play=
+
 
 #EXTINF:-1 tvg-id="148179563" tvg-name="MBC MOOD" tvg-logo="https://assets-new.mbcmood.com/mbc-mood/channel/1780385818Logo-Circle.png" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", MBC Mood HD
 #STN-STREAM:{"streamId":"primary2","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/414073.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/472497.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC VARIETY" tvg-logo="https://i0.wp.com/ksalogo.com/wp-content/uploads/2025/01/MBC-Variety.png?fit=1000%2C1000&ssl=1" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", MBC VARIETY HD
@@ -1044,11 +1037,7 @@ https://blcco.linkip.org/live/1639_.m3u8?play=
 
 
 #EXTINF:-1 tvg-id="" tvg-name="mbc geographic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ72XvhR40dyaFiAfc0L1rF_adpF9NyvDK7r6BWyo5b26xOF2g_CxfQMvku&s=10" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", Mbc Geographic
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413800.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/215352.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/31555871246941974/U09ZEDdu@6X!PeD/215357","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413801.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413802.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 #EXTINF:-1 tvg-id="" tvg-name="mbc geographic2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ72XvhR40dyaFiAfc0L1rF_adpF9NyvDK7r6BWyo5b26xOF2g_CxfQMvku&s=10" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", Mbc Geographic 2
 http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/215357.ts
@@ -1060,18 +1049,15 @@ http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/215357.ts
 http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413804.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="mbc premium" tvg-logo="https://img.magnific.com/premium-vector/mbc-logo-creative-modern-minimalist-initial-monogram-symbol-typography-vector-elegant-icon-design_1237311-8456.jpg" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", Mbc Premium +
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413805.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/215354.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413806.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 #EXTINF:-1 tvg-id="" tvg-name="mbc plus+" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1766e929-e56d-41f5-b1cf-93ed998dcc41/dilcp34-9647dfce-b290-4119-a365-63650c5047f8.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xNzY2ZTkyOS1lNTZkLTQxZjUtYjFjZi05M2VkOTk4ZGNjNDEvZGlsY3AzNC05NjQ3ZGZjZS1iMjkwLTQxMTktYTM2NS02MzY1MGM1MDQ3ZjguanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.1_WpGNEoUsjyWcn2KYikviZ6JDaz9TYtG7z0ScsNpjM" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", Mbc Plus +
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/31555871246941974/U09ZEDdu@6X!PeD/216272","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/216272.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 #EXTINF:-1 tvg-id="" tvg-name="mbc famliy" tvg-logo="https://vid.alarabiya.net/images/2014/07/31/19675266-b896-49fe-a66e-a25d0ba33ffe/19675266-b896-49fe-a66e-a25d0ba33ffe_16x9_1200x676.jpg" group-title="M B C", Mbc Family +
-#STN-STREAM:{"streamId":"primary2","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413808.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/215356.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-
+http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413808.ts
 
 #EXTINF:-1 tvg-id="148179564" tvg-name="AFLAM" tvg-logo="https://shahid.mbc.net/mediaObject/c2c721ae-6dbf-410d-adb5-5efffdeea175" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", AFLAM
 #STN-STREAM:{"streamId":"primary2","url":"https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -1085,12 +1071,13 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413804.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdauNcfuKH_rH_TLyx2jin13SrNV0bOk4iPEU9lyWqtQ&s=10" group-title="M B C", مسرح مصر
 #STN-STREAM:{"streamId":"primary2","url":"https://shd-amg-fast.lg.mncdn.com/tx009/playlist.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/70705.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary4","url":"http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/937932","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/937932
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZQ-rmPC_mQUgkWgLCbrMC0TflomZH23D1-2XSS5jzD-rkeK8gLcp04TL3&s=10" group-title="M B C", الكبير اوي
 #STN-STREAM:{"streamId":"primary2","url":"https://shd-amg-fast.lg.mncdn.com/tx013/playlist.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/48727.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/472594.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/472594.ts
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbsvDhPWxCNI37lPDsPR1Z78uwZqqHomOmJ61UDg3GDopGjukyXFKU8f0&s=10" group-title="M B C", اللعبه
 #STN-STREAM:{"streamId":"primary2","url":"https://shd-amg-fast.lg.mncdn.com/tx014/playlist.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/233688.ts":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
@@ -1121,7 +1108,6 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413804.ts
 
 
 #EXTINF:-1 tvg-id="148179569" tvg-name="Panorama FM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMkmZ1uz25wPwn2t7uGaEEHqN3GnNkYk_uQ8rqp1ul-YSGxKwBOEm-3Y&s=10" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C", Panorama FM
-#STN-STREAM:{"streamId":"primary","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/414071.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVBZCFQLN2ENwKdf0tlc4qCn-Wf8QeZNIvkfQg1HIiDetLKAJklROUyOjW&s=10" group-logo="https://elfann.com/i/large/5252798_1740475978.jpg" group-title="M B C",MBC FM
@@ -1137,20 +1123,19 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/413804.ts
 #EXTINF:-1 tvg-id="" tvg-logo="http://widget.ottplayer.tv/upictures/188e0cc5-a186-4604-90d3-bd00800cb28d.png" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVDlwVxRuq8-B4HxuPzLw-JVxACIAijTV_RMJ2Um_V7frBS_ENY6PFHD4&s=10" group-title="ROTANA",Rotana Aflam+
 #STN-STREAM:{"streamId":"primary2","url":"https://cdn1.iptvcdn.tv/mcnc/ROTANA_AFLAMPLUS/playlist.m3u8?token=demo","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1639257","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-
 https://blcco.linkip.org/live/1676_.m3u8
 http://185.191.126.127:8080/live//0566084413/1394394776132208/97854.ts
 
 #EXTINF:-1 tvg-id="" tvg-logo="http://widget.ottplayer.tv/upictures/bbeea3c7-1af2-4992-b48e-07ae7a7bd14c.png" group-title="ROTANA",Rotana Cinema 
-#STN-STREAM:{"streamId":"primary2","url":"https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
-#STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/792.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1508875.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 http://185.9.2.18/chid_288/index.m3u8
 
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx6TFPvw8UtHmloW5CY0hOHkkPuUNCW1BRoF_pkqBxI_0R0eh7HAOeaO3V&s=10" group-title="ROTANA",Rotana Cinema Ksa
 #STN-STREAM:{"streamId":"primary2","url":"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+#STN-STREAM:{"streamId":"primary2","url":"http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/792.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary2","url":"http://195.128.27.253/4116039046/6281134156/1868710","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 
 
@@ -1261,6 +1246,9 @@ http://195.128.27.253/4116039046/6281134156/2024758
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShAd5hZAcAJQCK752PdBbD6e4cXFmelvJaThb6w6s7uhPgDgogQiNCW5U&s=10" group-title="STARZ Entertainment",STARZ KIDS HD
 #STN-STREAM:{"streamId":"primary","url":"https://blc2cr.linkip.org/live/90151_.m3u8?play=","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
 #STN-STREAM:{"streamId":"primary","url":"http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/472598.ts","headers":{"User-Agent":"Mozilla/5.0"},"encryption":{}}
+
+#EXTINF:-1 tvg-id="" tvg-name="OSN Art" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShAd5hZAcAJQCK752PdBbD6e4cXFmelvJaThb6w6s7uhPgDgogQiNCW5U&s=10" group-title="STARZ Entertainment", STARZ Documentary
+http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/230688.ts
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShAd5hZAcAJQCK752PdBbD6e4cXFmelvJaThb6w6s7uhPgDgogQiNCW5U&s=10" group-title="STARZ Entertainment",STARZ GULF HD
 
